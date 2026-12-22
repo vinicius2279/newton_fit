@@ -13,11 +13,10 @@ Possui banco de dados SQLite para persistência e armazenamento das informaçõe
 - SQLite
 - Expo
 
-## Evoluções planejadas
+## Evoluções Planejadas
 
-Implementação de CRUD de funcionários.
-
-Expansão das funcionalidades de gerenciamento de treinos.
+- Adicionar CRUD de funcionários.
+- Ampliar a gestão de treinos.
 
 ## Screenshots
 
@@ -31,7 +30,3 @@ Expansão das funcionalidades de gerenciamento de treinos.
 <img src="screenshots/treino.jpg" width="300" height="550" />
 
 
-## Projeto de Evolução
-
-- Adicionar CRUD de funcionários.
-- Ampliar a gestão de treinos.
